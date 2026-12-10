@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nolivi · Suivi d’abonnements</title>
+<meta name="description" content="Suis tes abonnements et essais gratuits sans oubli, sans compte ni publicité.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#14161B">
+<style>
+:root { color-scheme: dark; --fond:#14161B; --carte:#1A1D24; --creux:#0F1116; --bord:rgba(255,255,255,0.07); --texte:#F4F5F8; --doux:#8C93A4; --accent:#F2B94B; --surAccent:#14161B; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fond); color:var(--texte); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+nav { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; padding: 18px 20px 0; }
+nav a { color: var(--doux); text-decoration:none; font-weight:600; letter-spacing:.02em; padding: 6px 14px; border-radius: 99px; border: 1px solid transparent; }
+nav a[aria-current="page"] { color: var(--accent); background: var(--creux); border-color: var(--bord); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.55); }
+.logo { text-align:center; margin: 24px 0 12px; }
+.logo img { width: 88px; height: 88px; border-radius: 24px; border: 1px solid var(--bord); box-shadow: 6px 6px 14px rgba(0,0,0,0.55), -4px -4px 10px rgba(255,255,255,0.04); }
+h1 { font-size: 30px; line-height:1.15; margin: 20px 0 6px; letter-spacing: -0.02em; }
+h2 { font-size: 18px; margin: 0 0 8px; color: var(--texte); }
+.sous { color: var(--doux); margin: 0 0 22px; font-weight: 500; }
+.carte { background: var(--carte); border: 1px solid var(--bord); box-shadow: 6px 6px 16px rgba(0,0,0,0.52), -4px -4px 12px rgba(255,255,255,0.03); border-radius: 22px; padding: 18px 20px; margin: 14px 0; }
+.carte p { margin: 6px 0; color: var(--doux); }
+.carte p strong { color: var(--texte); }
+a { color: var(--accent); font-weight: 600; }
+.bouton { display:inline-block; background: var(--accent); color: var(--surAccent); box-shadow: 4px 4px 12px rgba(0,0,0,0.5); font-weight:700; text-decoration:none; padding: 12px 22px; border-radius: 16px; margin-top: 8px; }
+footer { text-align:center; color: var(--doux); font-size: 14px; padding: 8px 20px 32px; }
+</style>
+</head>
+<body>
+<nav><a href="index.html" aria-current="page">L’app</a><a href="confidentialite.html">Confidentialité</a><a href="assistance.html">Assistance</a></nav>
+<main>
+<div class="logo"><img src="icon.png" alt="Nolivi" width="88" height="88"></div>
+<h1>Tes abonnements, sans oubli.</h1>
+<p class="sous">L’app mobile sobre et privée pour maîtriser tes prélèvements et essais gratuits.</p>
+<section class="carte"><h2>Simple dès l’ouverture</h2><p>Ajoute tes abonnements et essais gratuits en quelques secondes depuis le catalogue ou manuellement. Vois tout de suite ton coût mensuel, ton total annuel et les prochaines échéances.</p></section>
+<section class="carte"><h2>Zéro essai oublié</h2><p>Nolivi programme des notifications locales sur ton téléphone avant chaque fin d’essai gratuit et chaque prélèvement.</p></section>
+<section class="carte"><h2>100 % privé et sans pub</h2><p>Aucun compte à créer, aucune connexion bancaire, aucune publicité. Tes fiches restent sur ton téléphone.</p></section>
+<section class="carte"><h2>Gratuit jusqu’à 4 abonnements</h2><p>La version gratuite inclut jusqu’à 4 abonnements actifs ou essais avec rappel J-2. Nolivi Pro débloque l’illimité, les multi-rappels (J-7, J-3, J-1, Jour J) et l’export CSV.</p></section>
+<p><a class="bouton" href="assistance.html">Besoin d’aide ?</a></p>
+</main>
+<footer>Nolivi, publié par Morgan Jamain · Hébergement : GitHub Pages (GitHub, Inc.) · <a href="mailto:nolivi.app.contact@gmail.com">nolivi.app.contact@gmail.com</a></footer>
+</body>
+</html>
