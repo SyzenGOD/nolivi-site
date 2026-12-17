@@ -4,9 +4,10 @@ Pages publiques de l'app (GitHub Pages, branche `main`, dossier racine) :
 
 - https://syzengod.github.io/nolivi-site/
 - https://syzengod.github.io/nolivi-site/confidentialite.html (URL donnée à Apple et Google)
-- https://syzengod.github.io/nolivi-site/assistance.html (URL d'assistance et mentions légales)
+- https://syzengod.github.io/nolivi-site/assistance.html (URL d'assistance, suppression des données et mentions légales)
 
-**Ne pas modifier ces pages à la main.** Elles sont fabriquées depuis le dépôt de l'app :
+**Ne pas modifier ces pages à la main.** Elles sont fabriquées depuis le dépôt de l'app
+(`outils/site/`, voir son LISEZMOI) :
 
 ```bash
 cd nolivi
