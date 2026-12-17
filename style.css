@@ -104,6 +104,62 @@ kbd {
 .nav a:hover { color: var(--texte); }
 .nav a[aria-current="page"] { color: var(--ambre); background: var(--creux); box-shadow: var(--creuse); }
 
+/* Choix de la langue : un globe, comme dans les Réglages de l'app. */
+.langues-menu { position: relative; }
+.langues-menu > summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+  height: 40px; padding: 0 12px 0 11px; border-radius: 999px; color: var(--texte); font-weight: 500; font-size: 14px;
+  background: var(--surface); box-shadow: var(--relief-doux); border: 1px solid var(--bord); user-select: none;
+}
+.langues-menu > summary::-webkit-details-marker, .menu-mobile > summary::-webkit-details-marker { display: none; }
+.langues-menu > summary svg:first-child { color: var(--ambre); }
+.langues-menu > summary svg:last-child { color: var(--tres-doux); transition: transform 0.2s; }
+.langues-menu[open] > summary svg:last-child { transform: rotate(180deg); }
+.langues-menu > summary:hover { color: var(--ambre); }
+.langues-menu ul {
+  position: absolute; right: 0; top: calc(100% + 10px); z-index: 30; list-style: none; margin: 0; padding: 8px;
+  width: 250px; max-height: min(70vh, 520px); overflow-y: auto; display: grid; gap: 2px;
+  background: var(--surface-haute); border: 1px solid var(--bord-fort); border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), var(--relief-doux);
+}
+.langues-menu li a {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 12px;
+  color: var(--texte); font-size: 15px; text-decoration: none;
+}
+.langues-menu li a small { color: var(--tres-doux); font-size: 12px; letter-spacing: 0.08em; }
+.langues-menu li a:hover { background: var(--surface); }
+.langues-menu li a[aria-current="true"] { background: var(--creux); box-shadow: var(--creuse); color: var(--ambre); }
+.langues-menu li a[aria-current="true"] small { color: var(--ambre); }
+.langues-pied > summary { height: 38px; }
+@media (max-width: 640px) { .langues-menu li a { padding: 7px 12px; } }
+.langues-pied ul { right: auto; left: 0; top: auto; bottom: calc(100% + 10px); }
+
+/* Menu des petits écrans : caché sur ordinateur. */
+.menu-mobile { display: none; position: relative; }
+.menu-mobile > summary {
+  list-style: none; cursor: pointer; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center;
+  color: var(--texte); background: var(--surface); box-shadow: var(--relief-doux); border: 1px solid var(--bord);
+}
+.menu-mobile[open] > summary { color: var(--ambre); box-shadow: var(--creuse); background: var(--creux); }
+.menu-panneau {
+  position: absolute; right: 0; top: calc(100% + 12px); z-index: 30; width: min(320px, calc(100vw - 36px));
+  padding: 12px; display: grid; gap: 10px;
+  background: var(--surface-haute); border: 1px solid var(--bord-fort); border-radius: 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), var(--relief-doux);
+}
+.menu-panneau nav { display: grid; gap: 2px; }
+.menu-panneau nav a { display: block; padding: 12px 14px; border-radius: 14px; color: var(--texte); font-weight: 500; font-size: 16px; text-decoration: none; }
+.menu-panneau nav a:hover { background: var(--surface); }
+.menu-panneau nav a[aria-current="page"] { color: var(--ambre); background: var(--creux); box-shadow: var(--creuse); }
+.menu-panneau .bouton { justify-content: center; }
+
+/* Coupures de ligne propres en japonais, coréen et chinois. */
+html[lang="ja"] body { line-break: strict; }
+html[lang="ko"] body { word-break: keep-all; }
+html[lang="zh-Hans"] body { line-break: strict; }
+html[lang="ja"] h1, html[lang="ja"] h2, html[lang="ko"] h1, html[lang="ko"] h2, html[lang="zh-Hans"] h1, html[lang="zh-Hans"] h2 { letter-spacing: 0; line-height: 1.25; }
+html[lang="de"] h1, html[lang="de"] h2, html[lang="nl"] h1, html[lang="nl"] h2, html[lang="pl"] h1, html[lang="pl"] h2, html[lang="tr"] h1, html[lang="tr"] h2 { hyphens: auto; overflow-wrap: anywhere; }
+
 /* ---------- Boutons ---------- */
 .bouton {
   display: inline-flex;
@@ -775,7 +831,10 @@ html:not(.js) .panneau-theme .telephone { width: 220px; }
 }
 @media (max-width: 860px) {
   .nav { display: none; }
-  .entete-ligne { justify-content: space-between; }
+  .entete-ligne { gap: 10px; }
+  .marque { margin-right: auto; }
+  .menu-mobile { display: block; }
+  .entete .bouton-ecrire { display: none; }
 }
 
 /* ---------- Téléphones ---------- */

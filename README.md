@@ -1,6 +1,7 @@
 # Site de Nolivi
 
-Pages publiques de l'app (GitHub Pages, branche `main`, dossier racine) :
+Pages publiques de l'app (GitHub Pages, branche `main`, dossier racine), en 12 langues
+(français à la racine, les autres dans `/en/`, `/es/`, `/de/`…) :
 
 - https://syzengod.github.io/nolivi-site/
 - https://syzengod.github.io/nolivi-site/confidentialite.html (URL donnée à Apple et Google)
